@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kushagra Kartikey Suman — Builder & Researcher</title>
+<meta name="description" content="Kushagra Kartikey Suman — B.Tech at IIT Patna. Founder of BountyDesk, automation builder, and materials researcher. Shipping products that earn real users." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="portfolio.css" />
+<script>
+/* Tweakable defaults — host rewrites this block on disk */
+window.TWEAKS_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "temperament": "editorial",
+  "accent": "indigo",
+  "density": "balanced",
+  "motion": "full"
+}/*EDITMODE-END*/;
+(function () {
+  try {
+    var saved = JSON.parse(localStorage.getItem("kks-tweaks") || "{}");
+    var t = Object.assign({}, window.TWEAKS_DEFAULTS, saved);
+    var el = document.documentElement;
+    el.setAttribute("data-temperament", t.temperament);
+    el.setAttribute("data-accent", t.accent);
+    el.setAttribute("data-density", t.density);
+    el.setAttribute("data-motion", t.motion || "full");
+    window.__tweakState = t;
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+
+<div id="field" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cur-label">View</span></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Kushagra Kartikey Suman — home">
+      <span class="mono">KK</span>
+      <span class="brand-name">Kushagra K. Suman<small>IIT Patna · Met. &amp; Materials</small></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm resume-nav-btn" href="#resume" id="resumeBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        Resume
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#work">Work</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<header class="hero section" data-screen-label="Hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-intro">
+        <span class="status-pill reveal"><span class="dot"></span> Open to internships &amp; research collaborations · 2026</span>
+        <h1 class="reveal" data-d="1">Kushagra Kartikey<br /><span class="line2">Suman.</span></h1>
+        <p class="headline reveal" data-d="2">I build products people actually use — from a <span class="accent">SaaS bounty platform</span> to AI automation pipelines and materials research.</p>
+        <p class="mission reveal" data-d="3">Second-year B.Tech at IIT Patna, optimizing for shipped work over credentials. I move fast across the stack: product, code, automation, and the lab.</p>
+        <div class="hero-cta reveal" data-d="3">
+          <a class="btn btn-primary" href="#work">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>
+            View Projects
+          </a>
+          <a class="btn btn-ghost" href="#resume">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Resume
+          </a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-social reveal" data-d="4">
+          <span class="label">Find me</span>
+          <a class="social-link" href="https://github.com/kushagra1607" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.6 8.21 11.16.6.11.82-.25.82-.56 0-.28-.01-1.02-.02-2-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.33-1.73-1.33-1.73-1.09-.73.08-.71.08-.71 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.13 0 0 1-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.28-1.52 3.29-1.2 3.29-1.2.65 1.63.24 2.83.12 3.13.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .31.21.69.83.57C20.57 21.88 24 17.48 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
+          </a>
+          <a class="social-link" href="https://linkedin.com/in/kushagra" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+          <a class="social-link" href="mailto:kartikeykushagra8@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a>
+          <a class="social-link" href="tel:+919576750084" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-portrait reveal" data-d="2">
+        <span class="portrait-deco"></span>
+        <div class="portrait-frame">
+          <image-slot id="portrait" shape="rect" placeholder="Drop your photo" fit="cover"></image-slot>
+        </div>
+        <div class="portrait-badge"><span class="flag">🇮🇳</span> Patna, India · Building in public</div>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="hero-stats reveal" id="statsRow">
+      <div class="stat"><div class="num"><span data-count="7.14" data-dec="2">7.14</span></div><div class="lbl">CGPA · B.Tech IIT Patna</div></div>
+      <div class="stat"><div class="num"><span data-count="6">6</span><span class="suffix">+</span></div><div class="lbl">Products shipped</div></div>
+      <div class="stat"><div class="num"><span data-count="5000">5,000</span><span class="suffix">+</span></div><div class="lbl">ML dataset entries</div></div>
+      <div class="stat"><div class="num"><span data-count="3">3</span></div><div class="lbl">Research professors</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Next.js</span><span>Supabase</span><span>n8n Automation</span><span>Gemini API</span><span>Python</span><span>Luau / Roblox</span><span>scikit-learn</span><span>ElevenLabs</span><span>Flash Sintering</span><span>TypeScript</span><span>Paddle Billing</span><span>Web Security</span><span>XRD Analysis</span><span>Vercel</span>
+    <span>Next.js</span><span>Supabase</span><span>n8n Automation</span><span>Gemini API</span><span>Python</span><span>Luau / Roblox</span><span>scikit-learn</span><span>ElevenLabs</span><span>Flash Sintering</span><span>TypeScript</span><span>Paddle Billing</span><span>Web Security</span><span>XRD Analysis</span><span>Vercel</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about" data-screen-label="About">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">About</span>
+      <h2 class="section-title">A builder who treats shipping as the real degree.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-body reveal" data-d="1">
+        <p class="about-lead">I'm a Metallurgical &amp; Materials Engineering undergrad at IIT Patna who spends most of his time turning ideas into things that run in production.</p>
+        <p>My path didn't start with a CS roll number — it started with curiosity. While studying phase diagrams and sintering kinetics by day, I taught myself to build full-stack software, AI automation systems, and game backends by night. The result is a body of work that spans a <strong>monetized SaaS platform</strong>, an <strong>autonomous content pipeline</strong>, a <strong>Roblox economy simulator</strong>, and ongoing <strong>flash-sintering research</strong> under three professors.</p>
+        <p>I care about proof of work. I'd rather show you a live product with real users than a line on a transcript. Right now I'm going deep on product engineering and web security (PortSwigger Academy — SQLi, XSS, IDOR) while keeping one foot firmly in the materials lab.</p>
+        <p>The long game: build companies and research that compound. Move fast, learn in public, and stay honest about what actually works.</p>
+      </div>
+      <aside class="reveal" data-d="2">
+        <div class="fact-card">
+          <div class="fact-row"><span class="k">Education</span><span class="v">B.Tech, Met. &amp; Materials<small>IIT Patna · 2024–2028</small></span></div>
+          <div class="fact-row"><span class="k">Roll No.</span><span class="v">2401MM17</span></div>
+          <div class="fact-row"><span class="k">Based in</span><span class="v">Patna, India</span></div>
+          <div class="fact-row"><span class="k">Focus</span><span class="v">Product · Automation<small>Materials research</small></span></div>
+          <div class="fact-row"><span class="k">Status</span><span class="v">Open to internships</span></div>
+        </div>
+        <div class="interests">
+          <span class="chip">Full-stack engineering</span>
+          <span class="chip">AI automation</span>
+          <span class="chip">Web security</span>
+          <span class="chip">Materials science</span>
+          <span class="chip">Founding products</span>
+          <span class="chip">Graph theory</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK / PROJECTS ============ -->
+<section class="section" id="work" data-screen-label="Projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Selected Work</span>
+      <h2 class="section-title">Six things I built — and what came of them.</h2>
+      <p class="section-sub">From a live SaaS platform to lab research. Each one shipped, not just sketched.</p>
+    </div>
+
+    <div class="proj-grid">
+
+      <!-- Featured: BountyDesk -->
+      <article class="proj-card featured reveal" style="--cover-ink:#3b4cf0; --cover-line:rgba(59,76,240,0.16);">
+        <div class="proj-cover" style="background:linear-gradient(135deg,#eceefe,#f7f7ff);">
+          <div class="cover-grid"></div>
+          <span class="proj-index">PROJECT 01</span>
+          <span class="glyph">B</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>BountyDesk</h3>
+            <span class="badge live"><span class="d"></span> Live</span>
+            <span class="proj-year">2025–26</span>
+          </div>
+          <p class="proj-desc"><b>Problem:</b> open-source maintainers and indie teams have bugs and features they'd happily pay to close, but no clean way to post, fund, and settle a bounty. <b>Solution:</b> a full SaaS marketplace where issues become fundable bounties — auth, row-level security, escrow-style billing, and payouts, all wired end-to-end.</p>
+          <div class="proj-meta">
+            <div><div class="m-label">Role</div><div class="m-val">Founder · sole engineer</div></div>
+            <div><div class="m-label">Stack</div><div class="m-val">Next.js 16 · Supabase · Paddle</div></div>
+            <div><div class="m-label">Impact</div><div class="m-val">Shipped live with real billing &amp; auth</div></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Next.js 16</span><span class="tag">Supabase</span><span class="tag">Paddle</span><span class="tag">TypeScript</span><span class="tag">Vercel</span><span class="tag">Postgres RLS</span>
+          </div>
+          <div class="proj-links">
+            <a class="btn btn-accent btn-sm" href="https://bountydesk.vercel.app" target="_blank" rel="noopener">Live demo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/kushagra1607/bountydesk" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.6 8.21 11.16.6.11.82-.25.82-.56 0-.28-.01-1.02-.02-2-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.33-1.73-1.33-1.73-1.09-.73.08-.71.08-.71 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.13 0 0 1-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.28-1.52 3.29-1.2 3.29-1.2.65 1.63.24 2.83.12 3.13.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .31.21.69.83.57C20.57 21.88 24 17.48 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
+              Source</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 YouTube Automation -->
+      <article class="proj-card reveal" data-d="1" style="--cover-ink:#c2820a; --cover-line:rgba(194,130,10,0.16);">
+        <div class="proj-cover" style="background:linear-gradient(135deg,#fbf2dd,#fffdf6);">
+          <div class="cover-grid"></div>
+          <span class="proj-index">PROJECT 02</span>
+          <span class="glyph">▶</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Shorts Automation</h3>
+            <span class="badge active"><span class="d"></span> Active</span>
+            <span class="proj-year">2025–26</span>
+          </div>
+          <p class="proj-desc">An end-to-end pipeline that scripts, voices, renders, and publishes YouTube Shorts with no human in the loop — orchestrated in n8n, scripted by Gemini, voiced by ElevenLabs, and assembled by Replicate + Creatomate.</p>
+          <div class="proj-meta">
+            <div><div class="m-label">Role</div><div class="m-val">Systems designer</div></div>
+            <div><div class="m-label">Impact</div><div class="m-val">Fully autonomous publishing loop</div></div>
+          </div>
+          <div class="tags">
+            <span class="tag">n8n</span><span class="tag">Gemini API</span><span class="tag">ElevenLabs</span><span class="tag">Replicate</span><span class="tag">Creatomate</span>
+          </div>
+          <div class="proj-spacer"></div>
+        </div>
+      </article>
+
+      <!-- 03 Treasure Tap -->
+      <article class="proj-card reveal" data-d="2" style="--cover-ink:#7141d8; --cover-line:rgba(113,65,216,0.16);">
+        <div class="proj-cover" style="background:linear-gradient(135deg,#efe9fc,#fcfbff);">
+          <div class="cover-grid"></div>
+          <span class="proj-index">PROJECT 03</span>
+          <span class="glyph">◆</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Treasure Tap</h3>
+            <span class="badge ship"><span class="d"></span> Shipping</span>
+            <span class="proj-year">2026</span>
+          </div>
+          <p class="proj-desc">A Roblox economy simulator with a real monetization layer — persistent player data, server-validated purchases via ProcessReceipt, and a managed codebase synced through Rojo.</p>
+          <div class="proj-meta">
+            <div><div class="m-label">Role</div><div class="m-val">Gameplay &amp; backend</div></div>
+            <div><div class="m-label">Impact</div><div class="m-val">Server-authoritative economy</div></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Luau</span><span class="tag">Rojo 7.6</span><span class="tag">DataStore</span><span class="tag">ProcessReceipt</span>
+          </div>
+          <div class="proj-spacer"></div>
+        </div>
+      </article>
+
+      <!-- 04 Movie Recommender -->
+      <article class="proj-card reveal" data-d="1" style="--cover-ink:#2563c9; --cover-line:rgba(37,99,201,0.16);">
+        <div class="proj-cover" style="background:linear-gradient(135deg,#e7eefb,#f8fafe);">
+          <div class="cover-grid"></div>
+          <span class="proj-index">PROJECT 04</span>
+          <span class="glyph">★</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>What To Watch Next</h3>
+            <span class="badge active"><span class="d"></span> Built</span>
+            <span class="proj-year">Dec–Jan ’25/26</span>
+          </div>
+          <p class="proj-desc">A content-based movie recommender built on a 5,000+ row dataset — feature engineering and cosine similarity in scikit-learn to surface what you'll actually want to watch next.</p>
+          <div class="proj-meta">
+            <div><div class="m-label">Role</div><div class="m-val">ML engineer</div></div>
+            <div><div class="m-label">Dataset</div><div class="m-val">5,000+ entries</div></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span>
+          </div>
+          <div class="proj-links">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/kushagra1607" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.6 8.21 11.16.6.11.82-.25.82-.56 0-.28-.01-1.02-.02-2-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.33-1.73-1.33-1.73-1.09-.73.08-.71.08-.71 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.13 0 0 1-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.28-1.52 3.29-1.2 3.29-1.2.65 1.63.24 2.83.12 3.13.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .31.21.69.83.57C20.57 21.88 24 17.48 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
+              Source</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 Campus App -->
+      <article class="proj-card reveal" data-d="2" style="--cover-ink:#1f9d57; --cover-line:rgba(31,157,87,0.16);">
+        <div class="proj-cover" style="background:linear-gradient(135deg,#e6f5ec,#f6fcf8);">
+          <div class="cover-grid"></div>
+          <span class="proj-index">PROJECT 05</span>
+          <span class="glyph">⌂</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Campus One-Stop</h3>
+            <span class="badge live"><span class="d"></span> Live</span>
+            <span class="proj-year">Apr 2024</span>
+          </div>
+          <p class="proj-desc">A one-stop web app for IIT Patna campus life — a Next.js front end backed by a Strapi headless CMS, built to centralize the scattered resources students actually need.</p>
+          <div class="proj-meta">
+            <div><div class="m-label">Role</div><div class="m-val">Full-stack</div></div>
+            <div><div class="m-label">Impact</div><div class="m-val">Deployed for campus use</div></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Next.js</span><span class="tag">Strapi</span><span class="tag">Node.js</span><span class="tag">Tailwind</span>
+          </div>
+          <div class="proj-links">
+            <a class="btn btn-accent btn-sm" href="https://campuskart-iit-patna.netlify.app/" target="_blank" rel="noopener">Live demo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 06 Flash Sintering Research -->
+      <article class="proj-card reveal" data-d="3" style="--cover-ink:#5f5f63; --cover-line:rgba(95,95,99,0.16);">
+        <div class="proj-cover" style="background:linear-gradient(135deg,#f0f0ef,#fafafa);">
+          <div class="cover-grid"></div>
+          <span class="proj-index">PROJECT 06</span>
+          <span class="glyph">⬡</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>Flash Sintering</h3>
+            <span class="badge ongoing"><span class="d"></span> Research</span>
+            <span class="proj-year">2025–Now</span>
+          </div>
+          <p class="proj-desc">Ongoing materials research into flash sintering under three IIT Patna professors — characterizing densification with XRD, SEM, and image analysis, and processing data in Origin Pro.</p>
+          <div class="proj-meta">
+            <div><div class="m-label">Role</div><div class="m-val">Research intern</div></div>
+            <div><div class="m-label">Methods</div><div class="m-val">XRD · SEM · ImageJ</div></div>
+          </div>
+          <div class="tags">
+            <span class="tag">XRD · Highscore+</span><span class="tag">SEM · ImageJ</span><span class="tag">Origin Pro</span>
+          </div>
+          <div class="proj-spacer"></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills" data-screen-label="Skills">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Toolkit</span>
+      <h2 class="section-title">What I work with, grouped by what I do with it.</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-col reveal" data-d="1">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+        <h3>Code</h3>
+        <div class="ct">Languages &amp; fundamentals</div>
+        <ul class="skill-list">
+          <li><span class="b"></span> C / C++</li>
+          <li><span class="b"></span> Python</li>
+          <li><span class="b"></span> JavaScript / TypeScript</li>
+          <li><span class="b"></span> Luau</li>
+          <li><span class="b"></span> HTML / CSS / SQL</li>
+          <li><span class="b"></span> Git · Linux</li>
+        </ul>
+      </div>
+      <div class="skill-col reveal" data-d="2">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <h3>Build</h3>
+        <div class="ct">Product &amp; infrastructure</div>
+        <ul class="skill-list">
+          <li><span class="b"></span> Next.js 16 · React · Node.js</li>
+          <li><span class="b"></span> Supabase · Postgres · RLS</li>
+          <li><span class="b"></span> Tailwind CSS · Vercel</li>
+          <li><span class="b"></span> Paddle Billing · Deno Edge</li>
+          <li><span class="b"></span> Rojo · Roblox Studio</li>
+          <li><span class="b"></span> OAuth 2.0 · REST APIs</li>
+        </ul>
+      </div>
+      <div class="skill-col reveal" data-d="3">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+        <h3>Automate + Research</h3>
+        <div class="ct">AI pipelines &amp; the lab</div>
+        <ul class="skill-list">
+          <li><span class="b"></span> n8n · Gemini · ElevenLabs</li>
+          <li><span class="b"></span> Replicate · Creatomate</li>
+          <li><span class="b"></span> Pandas · NumPy · scikit-learn</li>
+          <li><span class="b"></span> Origin Pro · ImageJ</li>
+          <li><span class="b"></span> Highscore+ · XRD Analysis</li>
+          <li><span class="b"></span> Web security (PortSwigger)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience" data-screen-label="Experience">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Experience &amp; Education</span>
+      <h2 class="section-title">The track record, in order.</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-period"><span class="now">2025 — Present</span><span>IIT Patna</span></div>
+        <div class="tl-main">
+          <h3>Research &amp; Startup Intern</h3>
+          <div class="org">Flash Sintering Group, IIT Patna <span class="sep"></span> under Prof. Devinder Yadav, Prof. Tamoghna &amp; Prof. Mohan</div>
+          <p>Running materials characterization for ongoing flash-sintering work — XRD and SEM analysis, densification studies, and data processing in Origin Pro — while building software products in parallel.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal" data-d="1">
+        <div class="tl-period"><span class="now">2024 — 2028</span><span>IIT Patna</span></div>
+        <div class="tl-main">
+          <h3>B.Tech — Metallurgical &amp; Materials Engineering</h3>
+          <div class="org">Indian Institute of Technology, Patna <span class="sep"></span> <span class="tag-score">CGPA 7.14</span> <span class="tag-score">Roll 2401MM17</span> <span class="tag-score">JEE Advanced</span></div>
+          <p>Admitted through JEE Advanced. Alongside coursework, self-directed learning across product engineering and security.</p>
+          <div class="tl-extras">
+            <span class="chip">AlgoUniversity Graph Theory Bootcamp — certified</span>
+            <span class="chip">PortSwigger Academy — SQLi · XSS · IDOR</span>
+          </div>
+        </div>
+      </div>
+      <div class="tl-item reveal" data-d="2">
+        <div class="tl-period"><span>2022</span><span>CBSE Board</span></div>
+        <div class="tl-main">
+          <h3>Class XII — CBSE</h3>
+          <div class="org">Senior Secondary <span class="sep"></span> <span class="tag-score">86.4%</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal" data-d="3">
+        <div class="tl-period"><span>2020</span><span>CBSE Board</span></div>
+        <div class="tl-main">
+          <h3>Class X — CBSE</h3>
+          <div class="org">Secondary <span class="sep"></span> <span class="tag-score">91%</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME + CONTACT ============ -->
+<section class="section contact" id="contact" data-screen-label="Contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal" id="resume">
+        <span class="eyebrow">Let's talk</span>
+        <h2>Building something<br />ambitious? Let's connect.</h2>
+        <p class="lead">Recruiting, research, or just want to compare notes on shipping fast — my inbox is open. I reply to everything.</p>
+        <a class="contact-mail" href="mailto:kartikeykushagra8@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          kartikeykushagra8@gmail.com
+        </a>
+        <div class="hero-cta" style="margin-top:30px;">
+          <a class="btn btn-primary" href="mailto:kartikeykushagra8@gmail.com?subject=Resume%20request%20—%20Kushagra%20Kartikey%20Suman">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Resume
+          </a>
+        </div>
+      </div>
+      <div class="contact-links reveal" data-d="1">
+        <a class="cl" href="mailto:kartikeykushagra8@gmail.com">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <span class="ct"><div class="t">Email</div><div class="s">kartikeykushagra8@gmail.com</div></span>
+          <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+        <a class="cl" href="https://linkedin.com/in/kushagra" target="_blank" rel="noopener">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span>
+          <span class="ct"><div class="t">LinkedIn</div><div class="s">in/kushagra</div></span>
+          <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+        <a class="cl" href="https://github.com/kushagra1607" target="_blank" rel="noopener">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.6 8.21 11.16.6.11.82-.25.82-.56 0-.28-.01-1.02-.02-2-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.33-1.73-1.33-1.73-1.09-.73.08-.71.08-.71 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.13 0 0 1-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.28-1.52 3.29-1.2 3.29-1.2.65 1.63.24 2.83.12 3.13.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .31.21.69.83.57C20.57 21.88 24 17.48 24 12.29 24 5.78 18.63.5 12 .5z"/></svg></span>
+          <span class="ct"><div class="t">GitHub</div><div class="s">github.com/kushagra1607</div></span>
+          <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+        <a class="cl" href="https://bountydesk.vercel.app" target="_blank" rel="noopener">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span>
+          <span class="ct"><div class="t">BountyDesk</div><div class="s">bountydesk.vercel.app</div></span>
+          <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+        <a class="cl" href="tel:+919576750084">
+          <span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span class="ct"><div class="t">Phone</div><div class="s">+91 95767 50084</div></span>
+          <span class="arr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="#top"><span class="mono">KK</span><span class="brand-name">Kushagra K. Suman</span></a>
+      <p class="foot-tag">Builder, researcher, and second-year B.Tech at IIT Patna. Shipping in public — one product at a time.</p>
+    </div>
+    <div class="footer-meta">
+      <div>© 2026 Kushagra Kartikey Suman</div>
+      <div>Designed &amp; built from scratch</div>
+      <a class="to-top" href="#top">Back to top
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="image-slot.js"></script>
+<script src="portfolio.js"></script>
+<script src="dynamic.js"></script>
+<script src="tweaks.js"></script>
+</body>
+</html>
