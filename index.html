@@ -108,7 +108,9 @@
       <div class="hero-portrait reveal" data-d="2">
         <span class="portrait-deco"></span>
         <div class="portrait-frame">
-          <image-slot id="portrait" shape="rect" placeholder="Drop your photo" fit="cover"></image-slot>
+          <img id="portraitImg" class="portrait-img" src="assets/portrait.jpg" alt="Kushagra Kartikey Suman"
+               onerror="this.remove();var s=document.getElementById('portrait');if(s)s.hidden=false;" />
+          <image-slot id="portrait" shape="rect" placeholder="Drop your photo" fit="cover" hidden></image-slot>
         </div>
         <div class="portrait-badge"><span class="flag">🇮🇳</span> Patna, India · Building in public</div>
       </div>
