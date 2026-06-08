@@ -10,11 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="portfolio.css" />
 
-<!-- Three.js via import map (no build step) -->
+<!-- Three.js via import map — vendored locally (no build step, no CDN dependency) -->
 <script type="importmap">
 {
   "imports": {
-    "three": "https://unpkg.com/three@0.161.0/build/three.module.js"
+    "three": "./vendor/three.module.js"
   }
 }
 </script>
@@ -117,7 +117,7 @@
     <!-- STATS -->
     <div class="hero-stats reveal" id="statsRow">
       <div class="stat"><div class="num"><span data-count="7.14" data-dec="2">7.14</span></div><div class="lbl">CGPA · B.Tech IIT Patna</div></div>
-      <div class="stat"><div class="num"><span data-count="6">6</span><span class="suffix">+</span></div><div class="lbl">Products shipped</div></div>
+      <div class="stat"><div class="num"><span data-count="7">7</span><span class="suffix">+</span></div><div class="lbl">Products shipped</div></div>
       <div class="stat"><div class="num"><span data-count="5000">5,000</span><span class="suffix">+</span></div><div class="lbl">ML dataset entries</div></div>
       <div class="stat"><div class="num"><span data-count="3">3</span></div><div class="lbl">Research professors</div></div>
     </div>
@@ -128,8 +128,8 @@
 <!-- ============ MARQUEE ============ -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Next.js</span><span>Supabase</span><span>n8n Automation</span><span>Gemini API</span><span>Python</span><span>Luau / Roblox</span><span>scikit-learn</span><span>ElevenLabs</span><span>Flash Sintering</span><span>TypeScript</span><span>Paddle Billing</span><span>Web Security</span><span>XRD Analysis</span><span>Vercel</span>
-    <span>Next.js</span><span>Supabase</span><span>n8n Automation</span><span>Gemini API</span><span>Python</span><span>Luau / Roblox</span><span>scikit-learn</span><span>ElevenLabs</span><span>Flash Sintering</span><span>TypeScript</span><span>Paddle Billing</span><span>Web Security</span><span>XRD Analysis</span><span>Vercel</span>
+    <span>Next.js</span><span>Supabase</span><span>n8n Automation</span><span>Gemini API</span><span>Python</span><span>Luau / Roblox</span><span>scikit-learn</span><span>ElevenLabs</span><span>Flash Sintering</span><span>TypeScript</span><span>Paddle Billing</span><span>Web Security</span><span>XRD Analysis</span><span>Vercel</span><span>Streamlit</span><span>XGBoost</span><span>LSTM</span>
+    <span>Next.js</span><span>Supabase</span><span>n8n Automation</span><span>Gemini API</span><span>Python</span><span>Luau / Roblox</span><span>scikit-learn</span><span>ElevenLabs</span><span>Flash Sintering</span><span>TypeScript</span><span>Paddle Billing</span><span>Web Security</span><span>XRD Analysis</span><span>Vercel</span><span>Streamlit</span><span>XGBoost</span><span>LSTM</span>
   </div>
 </div>
 
@@ -143,7 +143,7 @@
     <div class="about-grid">
       <div class="about-body reveal" data-d="1">
         <p class="about-lead">I'm a Metallurgical &amp; Materials Engineering undergrad at IIT Patna who spends most of his time turning ideas into things that run in production.</p>
-        <p>My path didn't start with a CS roll number — it started with curiosity. While studying phase diagrams and sintering kinetics by day, I taught myself to build full-stack software, AI automation systems, and game backends by night. The result is a body of work that spans a <strong>monetized SaaS platform</strong>, an <strong>autonomous content pipeline</strong>, a <strong>Roblox economy simulator</strong>, and ongoing <strong>flash-sintering research</strong> under three professors.</p>
+        <p>My path didn't start with a CS roll number — it started with curiosity. While studying phase diagrams and sintering kinetics by day, I taught myself to build full-stack software, AI automation systems, and game backends by night. The result is a body of work that spans a <strong>monetized SaaS platform</strong>, a <strong>machine-learning steelmaking simulator</strong>, an <strong>autonomous content pipeline</strong>, a <strong>Roblox economy simulator</strong>, and ongoing <strong>flash-sintering research</strong> under three professors.</p>
         <p>I care about proof of work. I'd rather show you a live product with real users than a line on a transcript. Right now I'm going deep on product engineering and web security (PortSwigger Academy — SQLi, XSS, IDOR) while keeping one foot firmly in the materials lab.</p>
         <p>The long game: build companies and research that compound. Move fast, learn in public, and stay honest about what actually works.</p>
       </div>
@@ -173,7 +173,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Selected Work</span>
-      <h2 class="section-title">Six things I built — and what came of them.</h2>
+      <h2 class="section-title">Seven things I built — and what came of them.</h2>
       <p class="section-sub">From a live SaaS platform to lab research. Each one shipped, not just sketched.</p>
     </div>
 
@@ -211,11 +211,43 @@
         </div>
       </article>
 
-      <!-- 02 YouTube Automation -->
-      <article class="proj-card reveal" data-d="1" style="--cover-ink:#f7c668; --cover-line:rgba(247,198,104,0.16);">
+      <!-- Featured: BOF Steelmaking Simulator -->
+      <article class="proj-card featured reveal" style="--cover-ink:#ff7a45; --cover-line:rgba(255,122,69,0.18);">
         <div class="proj-cover">
           <div class="cover-grid"></div>
           <span class="proj-index">PROJECT 02</span>
+          <span class="glyph">⬢</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <h3>BOF Steelmaking Simulator</h3>
+            <span class="badge live"><span class="d"></span> Live</span>
+            <span class="proj-year">2025–26</span>
+          </div>
+          <p class="proj-desc"><b>Where my materials degree meets machine learning.</b> An interactive simulator for the Basic Oxygen Furnace — the heart of modern steelmaking — that predicts endpoint melt chemistry and temperature from charge inputs. It pairs gradient-boosted trees (<b>XGBoost</b>) with an <b>LSTM</b> for the time-series blow, served as a live Streamlit app with real-time Plotly visualizations.</p>
+          <div class="proj-meta">
+            <div><div class="m-label">Role</div><div class="m-val">Solo · ML engineer</div></div>
+            <div><div class="m-label">Models</div><div class="m-val">XGBoost + LSTM ensemble</div></div>
+            <div><div class="m-label">Note</div><div class="m-val">Repo private — protecting model IP</div></div>
+          </div>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">XGBoost</span><span class="tag">LSTM</span><span class="tag">Pandas</span><span class="tag">Plotly</span>
+          </div>
+          <div class="proj-links">
+            <a class="btn btn-accent btn-sm" href="https://bof-deploy-23nkn2sxqegacxtn8sm9u3.streamlit.app/" target="_blank" rel="noopener">Live app
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <span class="btn btn-ghost btn-sm" style="opacity:.62;" title="Source kept private to protect ML model IP / patents">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Private repo</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 YouTube Automation -->
+      <article class="proj-card reveal" data-d="1" style="--cover-ink:#f7c668; --cover-line:rgba(247,198,104,0.16);">
+        <div class="proj-cover">
+          <div class="cover-grid"></div>
+          <span class="proj-index">PROJECT 03</span>
           <span class="glyph">▶</span>
         </div>
         <div class="proj-body">
@@ -240,7 +272,7 @@
       <article class="proj-card reveal" data-d="2" style="--cover-ink:#b78cff; --cover-line:rgba(183,140,255,0.16);">
         <div class="proj-cover">
           <div class="cover-grid"></div>
-          <span class="proj-index">PROJECT 03</span>
+          <span class="proj-index">PROJECT 04</span>
           <span class="glyph">◆</span>
         </div>
         <div class="proj-body">
@@ -261,29 +293,31 @@
         </div>
       </article>
 
-      <!-- 04 Movie Recommender -->
+      <!-- 05 Movie Recommender -->
       <article class="proj-card reveal" data-d="1" style="--cover-ink:#5aa6ff; --cover-line:rgba(90,166,255,0.16);">
         <div class="proj-cover">
           <div class="cover-grid"></div>
-          <span class="proj-index">PROJECT 04</span>
+          <span class="proj-index">PROJECT 05</span>
           <span class="glyph">★</span>
         </div>
         <div class="proj-body">
           <div class="proj-top">
             <h3>What To Watch Next</h3>
-            <span class="badge active"><span class="d"></span> Built</span>
+            <span class="badge live"><span class="d"></span> Live</span>
             <span class="proj-year">Dec–Jan ’25/26</span>
           </div>
-          <p class="proj-desc">A content-based movie recommender built on a 5,000+ row dataset — feature engineering and cosine similarity in scikit-learn to surface what you'll actually want to watch next.</p>
+          <p class="proj-desc">A zero-dependency movie recommender that runs entirely in the browser — a <b>hybrid similarity engine</b> blending genre vectors with a description bag-of-words to surface what you'll actually want to watch next. No backend, no framework, just hand-written vanilla JS.</p>
           <div class="proj-meta">
-            <div><div class="m-label">Role</div><div class="m-val">ML engineer</div></div>
-            <div><div class="m-label">Dataset</div><div class="m-val">5,000+ entries</div></div>
+            <div><div class="m-label">Role</div><div class="m-val">Solo · ML &amp; front end</div></div>
+            <div><div class="m-label">Engine</div><div class="m-val">Genre vectors + BoW similarity</div></div>
           </div>
           <div class="tags">
-            <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span>
+            <span class="tag">Vanilla JS</span><span class="tag">HTML5 / CSS3</span><span class="tag">Similarity Engine</span><span class="tag">GitHub Pages</span>
           </div>
           <div class="proj-links">
-            <a class="btn btn-ghost btn-sm" href="https://github.com/kushagra1607" target="_blank" rel="noopener">
+            <a class="btn btn-accent btn-sm" href="https://kushagra1607.github.io/what-to-watch-next/" target="_blank" rel="noopener">Live demo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/kushagra1607/what-to-watch-next" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.6 8.21 11.16.6.11.82-.25.82-.56 0-.28-.01-1.02-.02-2-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.33-1.73-1.33-1.73-1.09-.73.08-.71.08-.71 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.5.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.13 0 0 1-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.28-1.52 3.29-1.2 3.29-1.2.65 1.63.24 2.83.12 3.13.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .31.21.69.83.57C20.57 21.88 24 17.48 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
               Source</a>
           </div>
@@ -294,7 +328,7 @@
       <article class="proj-card reveal" data-d="2" style="--cover-ink:#36d399; --cover-line:rgba(54,211,153,0.16);">
         <div class="proj-cover">
           <div class="cover-grid"></div>
-          <span class="proj-index">PROJECT 05</span>
+          <span class="proj-index">PROJECT 06</span>
           <span class="glyph">⌂</span>
         </div>
         <div class="proj-body">
@@ -322,7 +356,7 @@
       <article class="proj-card reveal" data-d="3" style="--cover-ink:#2ad6ff; --cover-line:rgba(42,214,255,0.16);">
         <div class="proj-cover">
           <div class="cover-grid"></div>
-          <span class="proj-index">PROJECT 06</span>
+          <span class="proj-index">PROJECT 07</span>
           <span class="glyph">⬡</span>
         </div>
         <div class="proj-body">
@@ -512,9 +546,9 @@
   </div>
 </footer>
 
-<!-- GSAP for scroll-driven motion (CDN, optional — app.js degrades without it) -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<!-- GSAP for scroll-driven motion — vendored locally (optional; app.js degrades without it) -->
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
 
 <script src="image-slot.js"></script>
 <script type="module" src="scene.js"></script>

@@ -13,10 +13,11 @@
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   const hasGSAP = typeof window.gsap !== "undefined";
 
-  /* ---------- Theme ---------- */
+  /* ---------- Theme ----------
+     Default to the immersive dark experience for first-time visitors;
+     honor a previously saved choice if one exists. */
   const stored = localStorage.getItem("kks-theme");
-  const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
-  root.setAttribute("data-theme", stored || (prefersLight ? "light" : "dark"));
+  root.setAttribute("data-theme", stored === "light" ? "light" : "dark");
 
   const themeToggle = document.getElementById("themeToggle");
   if (themeToggle) {
