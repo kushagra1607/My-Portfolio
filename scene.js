@@ -61,6 +61,11 @@ import * as THREE from "three";
      Central crystal: solid core + wireframe shell + glow edges
   --------------------------------------------------------- */
   const group = new THREE.Group();
+  // Nudge the crystal slightly left of centre so it clears the right-side
+  // hero portrait at every width (the photo frame can't move far on narrow
+  // screens). HERO_SCALE shrinks it a touch for the same reason.
+  group.position.x = -0.6;
+  const HERO_SCALE = 0.82;
   scene.add(group);
 
   const coreGeo = new THREE.IcosahedronGeometry(2.05, 1);
@@ -217,7 +222,7 @@ import * as THREE from "three";
 
     // Gentle breathing scale, plus it recedes as you scroll down.
     const breathe = reduce ? 1 : 1 + Math.sin(t * 0.8) * 0.03;
-    const s = breathe * (1 - scrollN * 0.28);
+    const s = HERO_SCALE * breathe * (1 - scrollN * 0.28);
     group.scale.setScalar(s);
 
     // Nebula drifts slowly the opposite way for depth.
