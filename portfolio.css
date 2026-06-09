@@ -261,7 +261,7 @@ main, .footer { position: relative; z-index: 2; }
 .social-link svg { width: 18px; height: 18px; }
 
 /* Hero portrait — floating 3D-tilt glass frame */
-.hero-portrait { position: relative; justify-self: center; perspective: 1000px; }
+.hero-portrait { position: relative; justify-self: end; perspective: 1000px; }
 .portrait-frame {
   position: relative; width: clamp(250px, 32vw, 360px); aspect-ratio: 4/5;
   border-radius: var(--radius-xl); overflow: hidden;
