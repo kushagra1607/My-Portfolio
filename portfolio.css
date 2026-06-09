@@ -261,7 +261,7 @@ main, .footer { position: relative; z-index: 2; }
 .social-link svg { width: 18px; height: 18px; }
 
 /* Hero portrait — floating 3D-tilt glass frame */
-.hero-portrait { position: relative; justify-self: end; perspective: 1000px; }
+.hero-portrait { position: relative; justify-self: end; left: clamp(2rem, 4.5vw, 4.5rem); perspective: 1000px; }
 .portrait-frame {
   position: relative; width: clamp(250px, 32vw, 360px); aspect-ratio: 4/5;
   border-radius: var(--radius-xl); overflow: hidden;
@@ -444,7 +444,7 @@ body.cursor-on a, body.cursor-on button, body.cursor-on .magnetic { cursor: none
 /* ---------- Responsive ---------- */
 @media (max-width: 920px) {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-  .hero-portrait { order: -1; justify-self: start; }
+  .hero-portrait { order: -1; justify-self: start; left: 0; }
   .about-grid { grid-template-columns: 1fr; gap: 40px; }
   .skills-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
